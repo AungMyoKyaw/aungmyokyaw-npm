@@ -1,14 +1,15 @@
 {
   "name": "aungmyokyaw",
   "version": "1.3.0",
-  "description": "Aung Myo Kyaw",
-  "main": "index.js",
+  "description": "A personal npm card for Aung Myo Kyaw",
+  "main": "src/index.js",
   "scripts": {
-    "format": "prettier --write \"**/*\"",
-    "lint": "eslint \"**/*\"",
-    "lint:fix": "eslint \"**/*\" --fix",
-    "test": "echo \"Error: no test specified\" && exit 0",
-    "demo": "node src/index"
+    "format": "prettier --write \"**/*.{js,json,md}\"",
+    "format:check": "prettier --check \"**/*.{js,json,md}\"",
+    "lint": "eslint \"**/*.js\"",
+    "lint:fix": "eslint \"**/*.js\" --fix",
+    "test": "echo \"No tests specified\" && exit 0",
+    "demo": "node src/index.js"
   },
   "files": [
     "src"
@@ -24,7 +25,10 @@
     "Aung Myo Kyaw",
     "Aung",
     "Myo",
-    "Kyaw"
+    "Kyaw",
+    "npm-card",
+    "personal-card",
+    "cli"
   ],
   "author": "Aung Myo Kyaw",
   "license": "MIT",
@@ -32,10 +36,12 @@
     "url": "https://github.com/AungMyoKyaw/aungmyokyaw/issues"
   },
   "homepage": "https://github.com/AungMyoKyaw/aungmyokyaw#readme",
+  "engines": {
+    "node": ">=18"
+  },
   "devDependencies": {
-    "eslint": "^6.1.0",
-    "eslint-plugin-react": "^7.14.3",
-    "prettier": "^1.18.2"
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5"
   },
   "dependencies": {
     "namecard": "^1.0.0"

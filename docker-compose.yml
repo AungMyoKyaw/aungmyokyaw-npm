@@ -1,8 +1,6 @@
-version: '3.7'
+version: '3.8'
 
 services:
   aungmyokyaw:
     build: .
     container_name: aungmyokyaw
-    volumes:
-      - ./:/home/aungmyokyaw
